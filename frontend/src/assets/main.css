@@ -2,3 +2,23 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Override Tailwind base styles for form inputs */
+@layer base {
+  input[type='text'],
+  input[type='email'],
+  input[type='password'],
+  input[type='number'],
+  select,
+  textarea {
+    @apply text-gray-900 bg-white;
+  }
+
+  input::placeholder {
+    @apply text-gray-400;
+  }
+
+  h1, h2, h3, h4, h5, h6, p, span, label {
+    @apply text-gray-900;
+  }
+}
